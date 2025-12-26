@@ -1,0 +1,7 @@
+ MONGO_URI=mongodb+srv://villageuser:password135@unknown.exx7eoa.mongodb.net/?appName=UNKNOWN
+JWT_SECRET=supersecret123
+ADMIN_USERNAME=admin
+ADMIN_PASSWORD=admin123
+
+
+
